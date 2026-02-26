@@ -1,0 +1,102 @@
+/* Global styles */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.6;
+    background-color: #f4f4f4;
+    color: #333;
+}
+
+/* Header */
+header.tête {
+    background-color: #282c34;
+    color: #fff;
+    text-align: center;
+    padding: 2rem 1rem;
+}
+
+header.tête h1 {
+    margin: 0;
+    font-size: 2.5rem;
+}
+
+header.tête .intro {
+    margin-top: 0.5rem;
+    font-style: italic;
+    font-size: 1.1rem;
+}
+
+/* Navigation */
+nav {
+    background: #fff;
+    border-bottom: 1px solid #ddd;
+    text-align: center;
+    padding: 0.5rem 0;
+}
+
+nav a {
+    margin: 0 1rem;
+    text-decoration: none;
+    color: #007acc;
+    font-weight: bold;
+}
+
+nav a:hover,
+nav a:focus {
+    color: #005a99;
+    text-decoration: underline;
+}
+
+/* Main content */
+main {
+    max-width: 800px;
+    margin: 2rem auto;
+    padding: 0 1rem;
+    background: #fff;
+    box-shadow: 0 0 10px rgba(0,0,0,0.05);
+}
+
+.chapter {
+    margin-bottom: 2rem;
+}
+
+.parti-title {
+    color: #282c34;
+    border-bottom: 2px solid #007acc;
+    padding-bottom: 0.25rem;
+    margin-top: 1.5rem;
+}
+
+.parti-body {
+    text-align: justify;
+}
+
+.parti-footer {
+    text-align: center;
+    padding: 1rem 0;
+    background: #282c34;
+    color: #fff;
+    font-size: 0.9rem;
+}
+
+/* Responsive image or other elements if needed */
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+/* Utility classes */
+strong {
+    color: #007acc;
+}
+
+em {
+    font-style: italic;
+}
+
+/* Accessibility and focus outlines */
+a:focus {
+    outline: 2px dashed #005a99;
+    outline-offset: 2px;
+}
